@@ -1,3 +1,3 @@
-# FJrodafoArchive's homepage
+# FJrodafo Archive
 
-Bookmark this to keep an eye on our project updates!
+The FJrodafo archive repository contains old and archived projects from FJrodafo's history.
